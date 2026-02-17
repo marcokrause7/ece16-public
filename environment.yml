@@ -1,0 +1,12 @@
+name: ECE16_env1
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - numpy
+  - matplotlib
+  - pyserial
+  - scipy
+  - pyyaml

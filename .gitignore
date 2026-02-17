@@ -1,0 +1,3 @@
+# ~/.gitignore (in your repo root)
+.DS_Store
+**/.DS_Store
