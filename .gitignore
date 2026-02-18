@@ -1,3 +1,17 @@
 # ~/.gitignore (in your repo root)
 .DS_Store
-**/.DS_Store
+__pycache__/
+*.pyc
+
+# envs
+.venv/
+venv/
+
+# python packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# secrets / local config
+.env
+.env.*
